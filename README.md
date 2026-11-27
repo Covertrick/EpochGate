@@ -12,6 +12,8 @@ EpochGate 为工具调用型 Agent 提供单机可靠执行和证据感知决策
 uv run --locked --package epochgate-runtime egctl serve --demo-mode --port 8766
 ```
 
+常规服务默认使用 `8765`。如果已经启动常规服务，可直接打开 [Research Lab](http://127.0.0.1:8765/#/research)。上面的命令将独立演示实例绑定到 `8766`，方便与常规服务同时运行。若启动时指定了其他端口，以终端 `serving` 后显示的地址为准。
+
 打开 [http://127.0.0.1:8766/](http://127.0.0.1:8766/)，在总览运行过期 Token 拒绝、幂等重放或崩溃恢复。运行详情可查看 Attempt、Effect、回执和恢复事件，实验分析可独立重算冻结归档。 [工作台截图](docs/observatory.md#验收截图) · [七分钟演示](docs/product/DEMO.md)
 
 ### 提交持久 Agent 任务
