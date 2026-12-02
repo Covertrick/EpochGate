@@ -1,0 +1,32 @@
+{
+  "pilot": {
+    "clusters": 40,
+    "cells": 120,
+    "journal_events": 835,
+    "effect_rows": 130,
+    "applied_effects": 130,
+    "recomputed_mismatches": 0,
+    "freeze_verified": true,
+    "archive_sha256": "ac776218226b6371405c974e6d21616f8834ed0015e398906a1dd777e77826e3",
+    "exports_sha256": {
+      "results.csv": "2ac007e627f64db698bdc4fadcdea5867da5edc107da199034c423def9e47d85",
+      "journal.jsonl": "e07839241b97a7c1d5b6ceed612dff1e771f21fa7a207618c9fb4dbd5e03936e",
+      "effect_events.jsonl": "49e9734c8a21134501dded96bc6656326f6578b318cb9f3b12dfcc7b990a519c"
+    }
+  },
+  "formal": {
+    "clusters": 120,
+    "cells": 360,
+    "journal_events": 2285,
+    "effect_rows": 360,
+    "applied_effects": 360,
+    "recomputed_mismatches": 0,
+    "freeze_verified": true,
+    "archive_sha256": "c9fa060d3a1bdecf529208e30fc66ce439061c51ccfe9c8c93b54ef78d67b392",
+    "exports_sha256": {
+      "results.csv": "77391552418e699b9e5582ff170dd4803f642bf375130273b7e296e0cc8af4a3",
+      "journal.jsonl": "a085e5cb6ff2fb0d63f2c2dd984e4b2d5013bb32e6227f71116ba70d362966cd",
+      "effect_events.jsonl": "55a6692153e98e9918cd53cfb63d29297095dbfccbebd507e0392f7a2af639d0"
+    }
+  }
+}
