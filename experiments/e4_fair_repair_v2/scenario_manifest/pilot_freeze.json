@@ -1,0 +1,16 @@
+{
+  "batch": "pilot",
+  "cases_sha256": "af56250c69ccbe1f602b28b40ac14796409a1d1cf18d032ebc50e9d906cecee2",
+  "case_count": 40,
+  "code_sha256": {
+    "run_batch.py": "edf7136a3f072375c443e8d9c4602c6664327ee86d4d482941e5717a5d8e52e3",
+    "runtime/fault_controller.py": "ca15fa9a246848353fd8ff56e971e41861bef469bac9e84cf5bd789a8c9e109e",
+    "runtime/effect_sink.py": "31a6892d27bd42e3f31a72403f77140d14d6d273cce76b74e32aec4a98d40256",
+    "runtime/worker.py": "8c7dfe6744bfa9b486460035fd709a306a49dbe83f31c60210580f7f9d6eb4fe",
+    "scenario_manifest/cases.py": "690d562abba38114a26ea165c288b8bd3cfa3bc4bfc3618a166ee71de228c522",
+    "scoring/outcome_contract.py": "0e34ab707f7bdb731ac91fd8e3e10854a480ccf5577691da3f1d161f046488eb",
+    "verify_batch.py": "7235f095b49688bd29512df2d67e48eff6d58c407de4850ec44fa45feff39f4b",
+    "test_acceptance.py": "b0f38c4cf070e52e96d62f1a7b495887fa789a8ece8fcb3bf873c61ce03d7c48",
+    "PROTOCOL.md": "620e0407824cf5e74bb282f57cc4987527a7474a84a815d40792329ab5c83fe9"
+  }
+}

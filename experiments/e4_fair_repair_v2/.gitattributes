@@ -1,0 +1,2 @@
+# Preserve byte-level protocol fingerprints and evidence checksums across Git checkouts.
+* -text
