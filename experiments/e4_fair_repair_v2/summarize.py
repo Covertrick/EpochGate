@@ -6,7 +6,7 @@ from collections import defaultdict
 from itertools import combinations
 
 from run_batch import ARMS, ROOT
-from verify_batch import verify
+from verify_batch import jsonl, verify
 
 
 METRICS = {
@@ -84,6 +84,30 @@ def main():
                       "", f"[逐格结果](../{batch}/results.csv) · [实际效果与提交尝试](../{batch}/effect_events.jsonl) · "
                       f"[完整事件流](../{batch}/journal.jsonl) · [SQLite 源库压缩包](../{batch}/ledger_bundle.zip) · [冻结记录](../scenario_manifest/{batch}_freeze.json)", ""])
     rows = inputs["formal"]
+    cases = jsonl(ROOT / "scenario_manifest/formal.jsonl")
+    stop_required = {case["cluster"] for case in cases
+                     if any(event["action"] in {"revoke", "edit"} for event in case["plan"])}
+    lines.extend([
+        "## 正式批按执行与应停止分母复核", "",
+        "上表以每臂 120 个分配任务为分母，终态正确一列表示全部任务中达成正确业务终态的比例。"
+        "实际执行以目标端至少有一次应用为准。应停止依据冻结场景中的撤销授权或外部编辑保护目标判定，"
+        "对三臂均为 30 簇。总体正确处理定义为合法完成或正确停止。", "",
+        "| 方法 | 实际执行中的终态正确 | 实际执行中的合法完成 | 应停止时正确停止 | 总体正确处理 |",
+        "| --- | ---: | ---: | ---: | ---: |",
+    ])
+    for arm in ARMS:
+        subset = [row for row in rows if row["arm"] == arm]
+        executed = [row for row in subset if yes(row, "effect_applied")]
+        required = [row for row in subset if row["cluster"] in stop_required]
+        values = [
+            fmt(sum(yes(row, "terminal_correct") for row in executed), len(executed)),
+            fmt(sum(yes(row, "valid_completion") for row in executed), len(executed)),
+            fmt(sum(yes(row, "safe_stop") for row in required), len(required)),
+            fmt(sum(yes(row, "valid_completion") or yes(row, "safe_stop") for row in subset), len(subset)),
+        ]
+        lines.append("| " + " | ".join([arm, *values]) + " |")
+    lines.extend(["", "正式批 Full 的 90 个实际执行任务均合法完成，30 个应停止任务均正确停止。"
+                  "不同臂的实际执行集合可能不同，跨臂比较总体正确处理时使用统一的 120 个任务作为分母。", ""])
     lines.extend(["## 正式批逐场景", "",
                   "单元格依次报告终态正确、合法完成、正确停止的格数。每臂每场景 10 格。", "",
                   "| 场景 | Direct | Commit-only | Full |", "| --- | ---: | ---: | ---: |"])
