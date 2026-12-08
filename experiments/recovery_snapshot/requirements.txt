@@ -1,0 +1,8 @@
+# Offline snapshot verification; native benchmark packages are not required.
+pytest==9.2.0
+pytest-asyncio==1.5.0
+hypothesis==6.170.33
+httpx==0.29.0
+dbos==3.7.0
+pydantic-ai-slim[openai,dbos]==2.77.0
+openai==3.62.0

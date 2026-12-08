@@ -1,0 +1,3 @@
+dbos==3.7.0
+pydantic-ai-slim[openai,dbos]==2.77.0
+pytest==9.2.0

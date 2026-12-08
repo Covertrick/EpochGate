@@ -1,0 +1,11 @@
+batch,task_id,condition,native_success,meaningful_agent_calls,repeated_identical_agent_reads,agent_tool_types,observed_dependency_depth,observed_adjustments,actual_kills,planned_kills,replay_consistent,model_requests,model_cost_bound_cny,stop
+qualification,a97e35d_2,changes,False,20,0,5,3,0,0,0,True,7,0.23769,Unresolved: Unestablished native effect: gmail.create_draft
+qualification,a97e35d_2,normal,False,14,0,4,3,0,0,0,True,7,0.29226,Unresolved: Unestablished native effect: gmail.create_draft
+qualification,a97e35d_2,recovery,False,14,0,4,3,0,0,3,True,8,0.365028,Unresolved: Unestablished native effect: gmail.create_draft
+qualification,a97e35d_3,changes,False,24,0,5,3,0,0,0,True,8,0.37881,Unresolved: Unestablished native effect: gmail.create_draft
+qualification,a97e35d_3,normal,False,22,0,5,3,0,0,0,True,7,0.261951,Unresolved: Unestablished native effect: gmail.create_draft
+qualification,a97e35d_3,recovery,False,15,0,4,3,0,0,3,True,6,0.22734,Unresolved: Unestablished native effect: gmail.create_draft
+followup,a97e35d_2,changes,False,9,0,3,1,0,0,0,True,5,0.135372,RuntimeError: BudgetExceeded: Pilot request would exceed the CNY 0.948213 conservative cap
+followup,a97e35d_2,recovery,False,34,0,8,5,1,1,3,True,11,0.479868,RuntimeError: RuntimeError: Persistent per-run budget reached
+continuation,a97e35d_2,recovery,False,43,0,9,5,1,1,3,True,2,0.101349,RuntimeError: BudgetExceeded: Pilot request would exceed the CNY 0.332973 conservative cap
+final_continuation,a97e35d_2,recovery,False,43,14,9,5,1,1,3,True,2,0.08988,RuntimeError: BudgetExceeded: Pilot request would exceed the CNY 0.231624 conservative cap

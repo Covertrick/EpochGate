@@ -69,3 +69,13 @@ experiments/**/__pycache__/
 
 # Local debug traces
 archive/traces/
+
+# Native recovery research: source and aggregate reports are committed separately.
+experiments/dynamic_recovery/results/
+experiments/obligation_pilot/reviewed_choices.json
+*.protected.json
+*.protected.jsonl
+*.bundle
+client_secret_*.json
+credentials.json
+token.json

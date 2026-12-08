@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-04T07:54:37.119434+00:00",
+  "implementation": "remaining-work-binding-v1",
+  "scope": "Host-reviewed resource/effect obligations; no live benchmark result",
+  "source_files": [
+    {
+      "path": "/Users/bytedance/Documents/Trae-CN/temp_20261202_02/EpochGate/packages/runtime/src/epochgate_runtime/obligations.py",
+      "sha256": "024bf82d27532b85ea9ae61e15a52a034b29b73dcd7d127431ed42715b868160"
+    },
+    {
+      "path": "/Users/bytedance/Documents/Trae-CN/temp_20261202_02/EpochGate/packages/runtime/src/epochgate_runtime/obligation_adapter.py",
+      "sha256": "e44b360da0f99b61ddde3f163eb7425045bf78ca849e8fcf1dd41d5b89ddf696"
+    },
+    {
+      "path": "/Users/bytedance/Documents/Trae-CN/temp_20261202_02/EpochGate/packages/runtime/src/epochgate_runtime/obligation_proposals.py",
+      "sha256": "893e9008f6cecdd0b80ed04e61fde0f2a19790b45636ae4dcacc8226c759ab9c"
+    }
+  ],
+  "qualification_source": {
+    "path": "/tmp/epochgate-obligation-dev-20261204/test_obligation_binding.py",
+    "sha256": "089349e8e735c25bdd6927a3d61ffe5ae894cf3d8b4ee212d0806aba26a88725"
+  },
+  "qualification": {
+    "path": "/tmp/epochgate-obligation-dev-20261204/qualification.log",
+    "sha256": "d9e570fa74319e9f2696e838f9af3f2a87bab4bb01995f74549330fd1899d5fa",
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=\"$PWD/packages/runtime/src\" /tmp/epochgate-dbos-venv-20261202/bin/python -m pytest /tmp/epochgate-obligation-dev-20261204/test_obligation_binding.py -q -p no:cacheprovider --basetemp=/tmp/epochgate-obligation-dev-20261204/pytest-tmp",
+    "passed": 36,
+    "seconds": 1.06,
+    "classification": "mechanism qualification"
+  },
+  "regression": {
+    "path": "/tmp/epochgate-obligation-dev-20261204/regression.log",
+    "sha256": "3b992e4db2f658e9ae2c362b387b5db6bb326f9ea893d2a81285591e60874c8c",
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=\"$PWD/packages/runtime/src\" /tmp/epochgate-dbos-venv-20261202/bin/python -m pytest packages/runtime/tests/test_durable_agent.py -q -p no:cacheprovider --basetemp=/tmp/epochgate-obligation-dev-20261204/regression-tmp",
+    "passed": 10,
+    "seconds": 1.46,
+    "classification": "mechanism qualification"
+  },
+  "total_passing_checks": 46,
+  "real_process_death_qualified": true,
+  "model_calls_in_this_phase": 0,
+  "live_benchmark_continuations": 0,
+  "model_spend_in_this_phase_cny": 0,
+  "formal_experiment_started": false,
+  "limitations": [
+    "Natural-language task drafts remain unreviewed and cannot acquire authority.",
+    "Finite qualification cases are not agent-effectiveness evidence.",
+    "Provider callbacks and tool semantics must be independently trustworthy.",
+    "External commit-time validation requires provider-side support.",
+    "Temporary qualification sources are outside the repository."
+  ]
+}
